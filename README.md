@@ -49,7 +49,7 @@
 ├── sentiment_analysis.py   # Обучение модели тональности
 ├── compare_topic.py        # Сравнение SVM vs Zero-Shot Transformers
 └── run_risk_analysis.py    # Пакетная проверка рисков
-
+```
 ---
 
 ## 📂 Датасет и Обучение
@@ -94,23 +94,23 @@
 ```bash
 git clone [https://github.com/your-username/bank-ai-analytics.git](https://github.com/your-username/bank-ai-analytics.git)
 cd bank-ai-analytics
-
+```
 ### 2. Установка зависимостей
 ```bash
 pip install -r requirements.txt
-
+```
 ### 3. Обучение моделей (Первый запуск)
 Перед запуском приложения необходимо сгенерировать файлы моделей ML:
 
 ```bash
 python scripts/sentiment_analysis.py
 python scripts/compare_topic.py
-
+```
 ### 4. 4. Запуск веб-приложения
 
 ```bash
 streamlit run app.py
-
+```
 ---
 
 ## 🔮 Планы по развитию
